@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Batas Kecamatan Kota Bandung</title>
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🗺️ Peta Wilayah Kota Bandung</h1>
+    <p>Peta Batas Administrasi Kecamatan Kota Bandung, Jawa Barat</p>
+</header>
+
+<main>
+    <section class="info">
+        <h2>Batas Wilayah Kecamatan</h2>
+        <p>
+            Peta interaktif yang menampilkan pembagian wilayah
+            administrasi kecamatan di Kota Bandung.
+        </p>
+        <div class="status" id="status">Memuat data peta...</div>
+    </section>
+
+    <div class="map-container">
+        <div id="map"></div>
+    </div>
+
+    <section class="keterangan">
+        <h3>Petunjuk Penggunaan</h3>
+        <ul>
+            <li>Klik wilayah untuk melihat nama kecamatan.</li>
+            <li>Gunakan tombol + dan - untuk memperbesar peta.</li>
+            <li>Geser peta untuk melihat wilayah lainnya.</li>
+            <li>Warna berbeda menunjukkan wilayah kecamatan yang berbeda.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Peta Batas Wilayah Kecamatan Kota Bandung</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
